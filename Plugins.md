@@ -5,3 +5,4 @@
 其他可選的 Plugin
 
 * [analytics.js-google-analytics](https://github.com/YouMeb/analytics.js-google-analytics) - 追蹤的同時把資料也送給 GA
+* [analytics.js-campaign](https://github.com/YouMeb/analytics.js-campaign) - 追蹤廣告活動，如果進入頁面時網址帶有追蹤碼，會觸發 `campaign:entering`
