@@ -6,6 +6,8 @@
   * data: `urlEncode(json)`
     * properties: https://github.com/YouMeb/analytics.js/wiki/%E4%BD%BF%E7%94%A8%E8%80%85%E8%B3%87%E6%96%99%E6%AC%84%E4%BD%8D
 
+https://github.com/YouMeb/analytics.js-user-info/blob/master/lib/index.js#L29-L33
+
 ### 使用者身份辨認
 
 * endpoint: http://webtracking.urad.com.tw/beacon
