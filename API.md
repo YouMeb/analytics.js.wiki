@@ -21,7 +21,9 @@ https://github.com/YouMeb/analytics.js-user-info/blob/master/lib/index.js#L29-L3
 
 ### 一般追蹤
 
-parameters 格式，`?paramName=s:b&j:{abc:123}`，每個 parameter 的直需要 url encode
+parameters 格式，`?paramName=s:b&paramName2=j:{abc:123}`，每個 parameter 的直需要 url encode
+
+`s:b`、`j:{abc:123}` 需要被 encode，`j` 代表 json，`s` 代表 string
 
 * endpointL http://webtracking.urad.com.tw/log
 * method: all
